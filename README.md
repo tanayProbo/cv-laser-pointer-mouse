@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-laser-pointer-mouse/)
 
 > **Tracks the brightest laser/LED hotspot with a neon trajectory tail and target reticle.**
 
@@ -13,6 +14,13 @@ Category: **Motion, Tracking & Physics**
 - High-value luminance thresholding + max-location smoothing
 - Rolling glowing pointer trajectory ribbon
 - Normalized screen coordinate readout
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-laser-pointer-mouse/**
 
 ## Installation
 
